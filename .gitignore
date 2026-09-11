@@ -1,0 +1,39 @@
+# Generated datasets, caches, checkpoints, and experiment outputs
+/data/
+/models/
+/results/
+/logs/
+/venv/
+/BYTEEYE/
+/rclone-*/
+/SemByte_camera_ready_patch/
+
+# Large/generated artifacts anywhere in the repository
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.tar
+*.tar.gz
+*.zip
+*.log
+__pycache__/
+*.py[cod]
+
+# External-baseline wrappers are intentionally excluded from the public
+# SemByte-only code release.
+/src/prepare_byteeye_data.py
+/src/train_eval_byteeye.py
+/src/measure_byteeye_e2e.py
+/src/run_mythril.py
+/src/measure_mythril_time.py
+/job_eval_byteeye.slurm
+/job_full_byteeye.slurm
+
+# Local manuscript and packaging artifacts
+/SemByte_camera_ready_review_update.tex
+/SemByte_camera_ready_patch.zip

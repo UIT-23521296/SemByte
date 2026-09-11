@@ -1,0 +1,15 @@
+accelerate
+bitsandbytes
+datasets
+matplotlib
+networkx
+numpy
+pandas
+peft
+pyevmasm
+py-solc-x
+scikit-learn
+torch
+torch-geometric
+tqdm
+transformers
